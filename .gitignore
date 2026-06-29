@@ -1,0 +1,18 @@
+# Dependencies
+**/node_modules/
+
+# Local env files (see .env.example in each project for the template)
+**/.env
+
+# Build output
+**/dist/
+**/dist-ssr/
+Go-service/server
+
+# Logs
+**/*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+*.swp
